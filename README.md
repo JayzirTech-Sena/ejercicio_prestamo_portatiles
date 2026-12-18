@@ -116,6 +116,8 @@ python sistema_prestamo_portatiles.py
 ejercicio_prestamo_portatiles/
 ├── sistema_prestamo_portatiles.py   # Código fuente principal de la aplicación
 ├── taller_prestamo_portatiles.docx  # Documento base con los requerimientos y casos del taller
+├── actividad_3_3_1_requisitos/     # ERS, matriz de trazabilidad y material del video (actividad 3.3.1)
+├── entrevistas/                     # Entrevista de requisitos, guía de aprendizaje y ejemplos
 └── README.md                        # Documentación técnica y guía de presentación
 ```
 
